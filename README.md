@@ -79,7 +79,7 @@ setx gemini YOUR_GEMINI_API_KEY     # Windows
 
 ---
 
-## ▶️ Usage :
+### ▶️ Usage :
 
 1. Run the Streamlit application:
 
